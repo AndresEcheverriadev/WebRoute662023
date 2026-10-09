@@ -2,7 +2,7 @@
   .homeBanner {
     width: 100%;
     height: auto;
-    background-image: url("../../imgs/bannerSept1Mobile.webp");
+    background-image: url("../../imgs/bannerOct1Mobile.webp");
     background-position: center;
     background-repeat: no-repeat;
     background-size: 100% auto;
@@ -11,7 +11,16 @@
   .homeBanner2 {
     width: 100%;
     height: auto;
-    background-image: url("../../imgs/bannerSept2Mobile.webp");
+    background-image: url("../../imgs/bannerOct2Mobile.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% auto;
+  }
+
+  .homeBanner3 {
+    width: 100%;
+    height: auto;
+    background-image: url("../../imgs/bannerOct3Mobile.webp");
     background-position: center;
     background-repeat: no-repeat;
     background-size: 100% auto;
@@ -35,21 +44,24 @@
 
 @media (max-width: 360px) {
   .homeBanner,
-  .homeBanner2 {
+  .homeBanner2,
+  .homeBanner3 {
     height: 300px;
   }
 }
 
 @media (max-width: 390px) {
   .homeBanner,
-  .homeBanner2 {
+  .homeBanner2,
+  .homeBanner3 {
     height: 315px;
   }
 }
 
 @media (max-width: 699px) {
   .homeBanner,
-  .homeBanner2 {
+  .homeBanner2,
+  .homeBanner3 {
     height: 315px;
   }
 }
