@@ -30,15 +30,35 @@ function Navbar() {
           >
             Reservas
           </a>
-          <a
-            className="navbarLink"
+          <div
+            className="navbarLink navbarLink__delivery"
             href="https://delivery.route66.cl/pedir"
             target="_blank"
             rel="noreferrer"
             onClick={() => handleClickNavbar("delivery")}
           >
             Delivery
-          </a>
+            <div className="navbarLink__delivery__links">
+              <a
+                className="navbarLink__delivery__link"
+                href="https://www.ubereats.com/store/route66-las-condes/5K2Kg7reR_61qC2YYlHetQ?diningMode=DELIVERY&pl=JTdCJTIyYWRkcmVzcyUyMiUzQSUyMkNhbGxlJTIwU2FudGElMjBWaWN0b3JpYSUyMDM0MCUyMiUyQyUyMnJlZmVyZW5jZSUyMiUzQSUyMmJlNzQ3MzcwLWVlYzQtYzk0ZS00MjkxLThmMGI5YjdlOTlmYyUyMiUyQyUyMnJlZmVyZW5jZVR5cGUlMjIlM0ElMjJ1YmVyX3BsYWNlcyUyMiUyQyUyMmxhdGl0dWRlJTIyJTNBLTMzLjQ0NzU3NTQlMkMlMjJsb25naXR1ZGUlMjIlM0EtNzAuNjM2NzQyNCU3RA%3D%3D&ps=1"
+                target="_blank"
+                rel="noreferrer"
+                onClick={() => handleClickNavbar("delivery")}
+              >
+                Uber Eats
+              </a>
+              <a
+                className="navbarLink__delivery__link"
+                href="https://delivery.route66.cl/pedir"
+                target="_blank"
+                rel="noreferrer"
+                onClick={() => handleClickNavbar("delivery")}
+              >
+                Justo
+              </a>
+            </div>
+          </div>
         </div>
         <div className="navbarLinksBottom">
           <a

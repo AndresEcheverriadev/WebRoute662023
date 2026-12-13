@@ -38,3 +38,28 @@
 .navbarLink:hover {
   color: var(--Blanco);
 }
+
+.navbarLink__delivery {
+  position: relative;
+}
+
+.navbarLink__delivery:hover .navbarLink__delivery__links {
+  display: flex;
+}
+
+.navbarLink__delivery__links {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  flex-direction: column;
+  background-color: var(--Blanco);
+  padding: 5px;
+  border-radius: 5px;
+  width: 100px;
+  z-index: 99;
+}
+
+.navbarLink__delivery__link {
+  color: var(--CelesteOscuro);
+}
