@@ -1,9 +1,9 @@
 {
   "files": {
     "main.css": "/static/css/main.5349b37b.css",
-    "main.js": "/static/js/main.836ee656.js",
+    "main.js": "/static/js/main.fb9dca16.js",
     "static/css/68.8b000441.chunk.css": "/static/css/68.8b000441.chunk.css",
-    "static/js/68.cabf0254.chunk.js": "/static/js/68.cabf0254.chunk.js",
+    "static/js/68.aac540ab.chunk.js": "/static/js/68.aac540ab.chunk.js",
     "static/css/419.151b7ed9.chunk.css": "/static/css/419.151b7ed9.chunk.css",
     "static/js/419.a35159f0.chunk.js": "/static/js/419.a35159f0.chunk.js",
     "static/css/754.c523fba3.chunk.css": "/static/css/754.c523fba3.chunk.css",
@@ -93,9 +93,9 @@
     "static/media/logoSpinoffBlanco.svg": "/static/media/logoSpinoffBlanco.8f44611f61dacb4a98047596636bef64.svg",
     "index.html": "/index.html",
     "main.5349b37b.css.map": "/static/css/main.5349b37b.css.map",
-    "main.836ee656.js.map": "/static/js/main.836ee656.js.map",
+    "main.fb9dca16.js.map": "/static/js/main.fb9dca16.js.map",
     "68.8b000441.chunk.css.map": "/static/css/68.8b000441.chunk.css.map",
-    "68.cabf0254.chunk.js.map": "/static/js/68.cabf0254.chunk.js.map",
+    "68.aac540ab.chunk.js.map": "/static/js/68.aac540ab.chunk.js.map",
     "419.151b7ed9.chunk.css.map": "/static/css/419.151b7ed9.chunk.css.map",
     "419.a35159f0.chunk.js.map": "/static/js/419.a35159f0.chunk.js.map",
     "754.c523fba3.chunk.css.map": "/static/css/754.c523fba3.chunk.css.map",
@@ -105,6 +105,6 @@
   },
   "entrypoints": [
     "static/css/main.5349b37b.css",
-    "static/js/main.836ee656.js"
+    "static/js/main.fb9dca16.js"
   ]
 }

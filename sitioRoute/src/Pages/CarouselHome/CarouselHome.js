@@ -9,9 +9,9 @@ import "./CarouselHome.css";
 function CarouselHome() {
   return (
     <Carousel>
-      <Carousel.Item>
+      {/* <Carousel.Item>
         <Banner1 />
-      </Carousel.Item>
+      </Carousel.Item> */}
       <Carousel.Item>
         <Banner2 />
       </Carousel.Item>
